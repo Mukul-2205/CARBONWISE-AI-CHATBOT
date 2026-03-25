@@ -1,0 +1,27 @@
+# Core dependencies
+streamlit
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-classic
+
+# Vector store
+faiss-cpu
+
+# Embeddings
+sentence-transformers
+torch
+
+# Data processing
+pandas
+plotly
+openpyxl
+
+# PDF processing
+pypdf
+pypdf2
+
+# Utilities
+python-dotenv
+tiktoken
